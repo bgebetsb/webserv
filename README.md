@@ -1,5 +1,12 @@
 # 💻 Webserv: A Custom HTTP/1.1 Server
 
+![42](https://img.shields.io/badge/42-Webserv-000000?logo=42&logoColor=white)
+![C++98](https://img.shields.io/badge/C%2B%2B-98-blue)
+![OS-Linux](https://img.shields.io/badge/OS-Linux-46a2f1?logo=linux&logoColor=white)
+![HTTP/1.1](https://img.shields.io/badge/HTTP-1.1-informational)
+![Event%20Loop-epoll](https://img.shields.io/badge/Event%20Loop-epoll-orange)
+![Build-Makefile](https://img.shields.io/badge/Build-Makefile-lightgrey)
+
 ## Overview
 `webserv` is a custom HTTP/1.1 server developed as part of the 42 curriculum. The project's goal is to implement a fully functional web server from scratch in C++98, without using any external libraries. It focuses on gaining a deep understanding of network programming, sockets, HTTP protocols, and event-driven architectures.
 
